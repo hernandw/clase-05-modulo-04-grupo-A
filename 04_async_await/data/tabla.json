@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "Carlos",
+    "email": "carlos@ejemplo.com",
+    "estado": true
+  },
+  {
+    "id": 2,
+    "nombre": "María",
+    "email": "maria@ejemplo.com",
+    "estado": false
+  },
+  {
+    "id": 3,
+    "nombre": "Andrés",
+    "email": "andres@ejemplo.com",
+    "estado": true
+  },
+  {
+    "id": 4,
+    "nombre": "Lucía",
+    "email": "lucia@ejemplo.com",
+    "estado": true
+  },
+  {
+    "id": 5,
+    "nombre": "Fernando",
+    "email": "fernando@ejemplo.com",
+    "estado": false
+  },
+  {
+    "id": 6,
+    "nombre": "Paula",
+    "email": "paula@ejemplo.com",
+    "estado": true
+  },
+  {
+    "id": 7,
+    "nombre": "Javier",
+    "email": "javier@ejemplo.com",
+    "estado": false
+  },
+  {
+    "id": 8,
+    "nombre": "Sofía",
+    "email": "sofia@ejemplo.com",
+    "estado": true
+  },
+  {
+    "id": 9,
+    "nombre": "Ricardo",
+    "email": "ricardo@ejemplo.com",
+    "estado": true
+  },
+  {
+    "id": 10,
+    "nombre": "Valentina",
+    "email": "valentina@ejemplo.com",
+    "estado": false
+  }
+]
